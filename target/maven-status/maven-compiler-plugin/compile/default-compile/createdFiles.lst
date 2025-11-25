@@ -1,0 +1,8 @@
+com\mycompany\ch09_cart\JAXRSConfiguration.class
+business\Product.class
+data\ProductIO.class
+business\Cart.class
+cart\ProductsServlet.class
+com\mycompany\ch09_cart\resources\JavaEE8Resource.class
+business\LineItem.class
+cart\CartServlet.class
